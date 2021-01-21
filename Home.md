@@ -1,4 +1,4 @@
-###Welcome to the BuildingsModel wiki!
+### Welcome to the BuildingsModel wiki!
 
 Convencionalmente, el plano arquitectónico de un edificio se puede
 modelar como lo muestra la Figura 1 (parte izquierda). Sin embargo, dicha
