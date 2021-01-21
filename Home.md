@@ -6,16 +6,17 @@ representación puede ser simplificado usando grafos, como se muestra en la part
 derecha de la Figura 1.
 
 ***
-
+![](https://raw.githubusercontent.com/javi-diaz47/BuildingsModel/master/Example.png)
 
 Fig. 1. Notación convencional con base en grafos adoptada para representar mapas
 de piso de edificios [5]: {contenido inicial, capacidad de nodo}; (tiempo de
 desplazamiento, capacidad de arco, identificador de arco)
 
 Cada nodo, vértice, representa una ubicación dentro de un edificio (e.g., cuartos,
-corredores, áreas seguras, escaleras, o intersecciones). Cada nodo se identifica con
-un identificador único; así como el piso en el que se ubica. Cada arco, o arista, por su parte, representa espacios que conectan un área con otra. Por ejemplo,
-corredores, puertas, o entradas. El modelo debe capturar las restricciones impuestas
+corredores, áreas seguras, escaleras, o intersecciones). 
+
+Cada nodo se identifica con un identificador único; así como el piso en el que se ubica. Cada arco, o arista, por su parte, representa espacios que conectan un área con otra. 
+Por ejemplo, corredores, puertas, o entradas. El modelo debe capturar las restricciones impuestas
 por el mismo edificio [5]. Específicamente, cada nodo tiene una capacidad limitada
 expresada por un entero no-negativo, capn, la cual representa el número de
 personas que pueden ser acomodadas en dicho nodo. La ocupación inicial de cada
